@@ -64,6 +64,20 @@ Ulta Beauty Inc (ULTA) — July 21, 2026 | Source: Finnhub
 - Consensus **improving** — Strong Buys ticked up 7 → 8 → 9 (Apr → May → Jul), Holds trimmed 10 → 8
 - Analysts getting more bullish as the stock sold off
 
+## Why Ulta Still Looks Interesting
+
+### 1. Cheap Valuation
+P/E of 17.6x (forward 15.4x), EV/EBITDA 11.05x, EV/FCF 18.5x — this is a quality retailer trading at a discount. ROE of 44.8% with a P/E under 18 is rare. The market punished the stock (-31% from Feb high of $715), and the price hasn't caught up to the fundamentals.
+
+### 2. No Debt
+Debt/Equity is 0.022x annual / 0.056x quarterly — essentially debt-free. Interest coverage is 857x. In a retail environment where competitors carry leverage, Ulta's clean balance sheet is a real advantage — they can invest, acquire, or weather downturns without financing stress.
+
+### 3. Strong Margins
+Gross margin 39.33%, Net margin 9.36%, Operating margin 12.43%. For a physical retailer, those are excellent numbers. Gross margin has held steady around 39% for 5 years. Even with some compression from historical peaks, the business is still highly profitable per dollar of sales. FCF/share is $29.59 TTM.
+
+### 4. Improving Analyst View
+9 Strong Buy, 16 Buy, 8 Hold, 1 Sell — ~74% bullish. The conviction is getting stronger as the price falls: Strong Buy count went 7 → 8 → 9 (Apr → May → Jul), Holds trimmed 10 → 8. Analysts are upgrading into the selloff, not out of it. That's a signal they think the dip is overdone.
+
 ## Final Read
 
 Ulta is a high-quality beauty retailer — 39% gross margins, 9.4% net margins, 44.8% ROE, zero debt, $29.59 FCF/share — trading at 17.6x earnings, which is cheap for what you get. Growth slowed from the post-COVID boom (EPS 3Y CAGR only 2.39%) but is reaccelerating (EPS +15.5% quarterly YoY, revenue +11% quarterly). The stock got hammered — down 31% from its February high of $715, hitting a fresh 52W low 3 weeks ago. Analysts are 74% bullish and getting more bullish on the dip. Sephora competitive pressure is real, but Ulta is investing — new CTO, $400M NYC flagship, tech-driven personalization. At 15.4x forward earnings with no debt and that kind of ROE, the risk/reward looks solid.
